@@ -1,0 +1,21 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+# 개인 회의 자료, 음성, 모델과 검색 인덱스는 커밋하지 않는다.
+local_data/
+recordings/
+models/
+indexes/
+dist/
+build/
