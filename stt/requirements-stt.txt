@@ -1,0 +1,6 @@
+numpy
+faster-whisper       
+silero-vad           
+sherpa-onnx          
+sounddevice          
+huggingface_hub      # 모델을 처음 받을 때만 필요 (폐쇄망 PC에는 없어도 됨)
