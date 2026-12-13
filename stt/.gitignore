@@ -1,0 +1,16 @@
+# 가상환경, 캐시
+.venv/
+__pycache__/
+*.pyc
+
+# 모델 파일 (용량이 크고 별도로 배포)
+models/
+
+# 녹음/오디오와 실행 결과 (개인 음성이 들어갈 수 있음)
+recordings/
+out/
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.jsonl

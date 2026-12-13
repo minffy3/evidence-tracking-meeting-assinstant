@@ -1,0 +1,3 @@
+-r requirements-local.txt
+requests>=2.31,<3
+chromadb>=1.0,<2

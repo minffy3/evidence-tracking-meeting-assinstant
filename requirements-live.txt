@@ -1,0 +1,3 @@
+-r requirements-rag.txt
+-r stt/requirements-stt.txt
+-r handoff/requirements.txt

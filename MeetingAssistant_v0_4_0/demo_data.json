@@ -1,0 +1,300 @@
+{
+  "meeting": {
+    "id": "meeting-demo",
+    "title": "서비스 배포 일정 조정 회의",
+    "initial_elapsed": 0,
+    "duration_seconds": 90,
+    "completion_text": "90초 시연 완료 · 최종 배포 일정은 보류됐어요"
+  },
+  "documents": [
+    {
+      "id": "doc-meeting",
+      "name": "11월 20일 회의록",
+      "pages": [
+        "서비스 배포 준비 회의\n\n배포 일정과 기능 테스트 범위를 검토했다.",
+        "배포 전 점검\n\n결제 기능을 우선 테스트하고, 결과를 공유 자료에 정리한다.",
+        "승인된 결정\n\n배포일은 11월 27일로 확정한다.\n고객 안내는 배포 일정 확정 후 담당자가 준비한다."
+      ]
+    },
+    {
+      "id": "doc-delivery",
+      "name": "A 프로젝트 납품 계획서",
+      "pages": [
+        "A 프로젝트 납품 계획\n\n납품 기한은 12월 4일이다.\n일정 변경 시 검수와 고객 안내 일정을 함께 확인한다."
+      ]
+    },
+    {
+      "id": "doc-checklist",
+      "name": "배포 전 점검표",
+      "pages": [
+        "배포 전 점검표\n\n1. 결제 기능 테스트\n2. 오류 수정 확인\n3. 고객 안내 준비\n4. 담당자별 점검 결과 공유"
+      ]
+    }
+  ],
+  "transcripts": [
+    {
+      "id": "u-001",
+      "start_seconds": 0,
+      "speaker": "진행자",
+      "text": "배포 일정부터 확인하겠습니다. 기존 일정은 11월 27일입니다.",
+      "is_final": true
+    },
+    {
+      "id": "u-002",
+      "start_seconds": 7,
+      "speaker": "개발 담당",
+      "text": "결제 테스트가 남아서 11월 30일로…",
+      "is_final": false
+    },
+    {
+      "id": "u-002",
+      "start_seconds": 7,
+      "speaker": "개발 담당",
+      "text": "결제 테스트가 남아서 11월 30일로 미루면 어떨까요?",
+      "is_final": true
+    },
+    {
+      "id": "u-003",
+      "start_seconds": 12,
+      "speaker": "검수 담당",
+      "text": "30일에는 고객 검수가 있어서 어렵습니다.",
+      "is_final": true
+    },
+    {
+      "id": "u-004",
+      "start_seconds": 19,
+      "speaker": "진행자",
+      "text": "그럼 배포를 12월 1일로 옮기는 건 어떨까요?",
+      "is_final": true
+    },
+    {
+      "id": "u-005",
+      "start_seconds": 28,
+      "speaker": "개발 담당",
+      "text": "그러면 납품도 12월 4일에서 7일로 미뤄야 합니다.",
+      "is_final": true
+    },
+    {
+      "id": "u-006",
+      "start_seconds": 37,
+      "speaker": "검수 담당",
+      "text": "7일 납품도 안 됩니다. 고객이 4일까지만 받을 수 있대요.",
+      "is_final": true
+    },
+    {
+      "id": "u-007",
+      "start_seconds": 44,
+      "speaker": "진행자",
+      "text": "검수는 오전으로 조정하고, 배포는 11월 30일 오후로 결정하죠. 납품은 4일로 유지합니다.",
+      "is_final": true
+    },
+    {
+      "id": "u-008",
+      "start_seconds": 55,
+      "speaker": "개발 담당",
+      "text": "안 됩니다. 그날 오후에는 배포 담당자가 없어서 장애 대응을 못 해요.",
+      "is_final": true
+    },
+    {
+      "id": "u-009",
+      "start_seconds": 64,
+      "speaker": "검수 담당",
+      "text": "다른 담당자가 가능한지 먼저 확인해야겠네요.",
+      "is_final": true
+    },
+    {
+      "id": "u-010",
+      "start_seconds": 74,
+      "speaker": "진행자",
+      "text": "그럼 방금 정한 배포 일정은 보류합니다. 담당자와 검수 시간을 확인한 뒤 다시 결정하죠.",
+      "is_final": true
+    },
+    {
+      "id": "u-011",
+      "start_seconds": 84,
+      "speaker": "개발 담당",
+      "text": "네. 확인 전까지 기존 계획서도 그대로 두겠습니다.",
+      "is_final": true
+    }
+  ],
+  "cards": [
+    {
+      "id": "card-001",
+      "utterance_id": "u-004",
+      "topic": "배포 일정 변경 제안",
+      "question": "배포일을 12월 1일로 변경하나요?",
+      "reason": "11월 30일에 반대 의견이 나와 다른 날짜를 제안했어요.",
+      "existing_label": "등록된 일정",
+      "existing_value": "11월 27일",
+      "current_label": "변경 제안",
+      "current_value": "12월 1일",
+      "quote": "배포일은 11월 27일로 확정한다.",
+      "document_id": "doc-meeting",
+      "page": 3
+    },
+    {
+      "id": "card-002",
+      "utterance_id": "u-005",
+      "topic": "납품 일정 변경 제안",
+      "question": "납품 일정도 함께 변경하나요?",
+      "reason": "배포 일정 조정에 따라 납품을 7일로 미루는 제안이 나왔어요.",
+      "existing_label": "등록된 일정",
+      "existing_value": "12월 4일",
+      "current_label": "변경 제안",
+      "current_value": "12월 7일",
+      "quote": "납품 기한은 12월 4일이다.",
+      "document_id": "doc-delivery",
+      "page": 1
+    },
+    {
+      "id": "card-003",
+      "utterance_id": "u-007",
+      "topic": "배포 일정 확정 발언",
+      "question": "배포를 11월 30일 오후로 확정하나요?",
+      "reason": "검수를 오전으로 조정하고 배포 일정을 확정하는 발언이 나왔어요.",
+      "existing_label": "등록된 일정",
+      "existing_value": "11월 27일",
+      "current_label": "확정 발언",
+      "current_value": "11월 30일 오후",
+      "quote": "배포일은 11월 27일로 확정한다.",
+      "document_id": "doc-meeting",
+      "page": 3
+    },
+    {
+      "id": "card-004",
+      "utterance_id": "u-010",
+      "topic": "배포 일정 최종 보류",
+      "question": "확정했던 배포 일정이 보류됐나요?",
+      "reason": "00:44의 확정 발언 뒤 담당자 부재로 반대가 나와 최종 보류했어요.",
+      "existing_label": "등록된 일정",
+      "existing_value": "11월 27일",
+      "current_label": "현재 상태",
+      "current_value": "보류",
+      "quote": "배포일은 11월 27일로 확정한다.",
+      "document_id": "doc-meeting",
+      "page": 3
+    }
+  ],
+  "events": [
+    {
+      "at": 0,
+      "type": "transcript",
+      "index": 0
+    },
+    {
+      "at": 7,
+      "type": "transcript",
+      "index": 1
+    },
+    {
+      "at": 9,
+      "type": "transcript",
+      "index": 2
+    },
+    {
+      "at": 12,
+      "type": "transcript",
+      "index": 3
+    },
+    {
+      "at": 19,
+      "type": "transcript",
+      "index": 4
+    },
+    {
+      "at": 20,
+      "type": "processing",
+      "text": "관련 근거를 찾고 있어요"
+    },
+    {
+      "at": 22,
+      "type": "card",
+      "index": 0
+    },
+    {
+      "at": 23,
+      "type": "processing",
+      "text": "음성을 듣고 있어요"
+    },
+    {
+      "at": 28,
+      "type": "transcript",
+      "index": 5
+    },
+    {
+      "at": 29,
+      "type": "processing",
+      "text": "관련 근거를 찾고 있어요"
+    },
+    {
+      "at": 31,
+      "type": "card",
+      "index": 1
+    },
+    {
+      "at": 32,
+      "type": "processing",
+      "text": "음성을 듣고 있어요"
+    },
+    {
+      "at": 37,
+      "type": "transcript",
+      "index": 6
+    },
+    {
+      "at": 44,
+      "type": "transcript",
+      "index": 7
+    },
+    {
+      "at": 45,
+      "type": "processing",
+      "text": "관련 근거를 찾고 있어요"
+    },
+    {
+      "at": 47,
+      "type": "card",
+      "index": 2
+    },
+    {
+      "at": 48,
+      "type": "processing",
+      "text": "음성을 듣고 있어요"
+    },
+    {
+      "at": 55,
+      "type": "transcript",
+      "index": 8
+    },
+    {
+      "at": 64,
+      "type": "transcript",
+      "index": 9
+    },
+    {
+      "at": 74,
+      "type": "transcript",
+      "index": 10
+    },
+    {
+      "at": 76,
+      "type": "processing",
+      "text": "관련 근거를 찾고 있어요"
+    },
+    {
+      "at": 78,
+      "type": "card",
+      "index": 3
+    },
+    {
+      "at": 79,
+      "type": "processing",
+      "text": "음성을 듣고 있어요"
+    },
+    {
+      "at": 84,
+      "type": "transcript",
+      "index": 11
+    }
+  ]
+}

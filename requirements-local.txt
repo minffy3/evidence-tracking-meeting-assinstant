@@ -1,0 +1,5 @@
+# 모델 없이 UI·연결 테스트를 실행할 최소 의존성임.
+-r MeetingAssistant_v0_4_0/requirements.txt
+numpy>=1.26
+
+requests>=2.31,<3
